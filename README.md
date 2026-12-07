@@ -1,5 +1,8 @@
 # Lab #2: Verified coding-agent lab
 
+
+![Описание картинки](./graph.svg)
+
 ## Setup
 To initialize the app run these commands in `/code` directory:
 

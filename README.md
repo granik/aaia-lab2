@@ -1,6 +1,7 @@
-# Lab-2
+# Lab #2: Verified coding-agent lab
 
-1. To initialize the app run these commands in `/code` directory:
+## Setup
+To initialize the app run these commands in `/code` directory:
 
 ```bash
 # Activate the virtual env
@@ -12,6 +13,7 @@ python -m pip install -r requirements-lock.txt
 python -m pip check
 ```
 
+## Run
 2. To run the agent run this command in `/code` directory:
 
 ```bash
